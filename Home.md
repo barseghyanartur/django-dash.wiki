@@ -1,1 +1,1 @@
-Welcome to the django-dash wiki!
+See the documentation at http://pythonhosted.org/django-dash/
