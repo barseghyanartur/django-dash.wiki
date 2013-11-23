@@ -5,9 +5,9 @@ See the documentation at http://pythonhosted.org/django-dash/
 Features and add-ons in progress
 =================================
 - Bootstrap 2 (Fluid) layout.
-![bootstrap2_edit_dashboard_preview](http://foreverchild.info/tmp/dash/bootstrap2_edit_dashboard_preview.png)
+![bootstrap2_edit_dashboard_preview](http://foreverchild.info/tmp/dash/bootstrap2_edit_dashboard_preview.jpg)
 
-![bootstrap2_view_dashboad_preview](http://foreverchild.info/tmp/dash/bootstrap2_view_dashboad_preview.png)
+![bootstrap2_view_dashboad_preview](http://foreverchild.info/tmp/dash/bootstrap2_view_dashboad_preview.jpg)
 
 - Placeholder cell margins definable for each placeholder.
 
