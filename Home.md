@@ -1,3 +1,7 @@
+Coming soon...
+=================================
+Version 0.4 with cool new features.
+
 Documentation
 =================================
 See the documentation at:
