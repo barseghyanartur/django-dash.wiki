@@ -1,12 +1,10 @@
 Documentation
 =============
-See the documentation at:
-
-- http://django-dash.readthedocs.org/en/latest/
+Check the `documentation <http://django-dash.readthedocs.org/en/latest/>`__
 
 TODOs/Roadmap
 =============
-https://github.com/barseghyanartur/django-dash/milestones
+Check the `milestones <https://github.com/barseghyanartur/django-dash/milestones>`__
 
 Testing
 =======
