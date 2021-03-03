@@ -6,7 +6,7 @@ See the documentation at:
 
 TODOs/Roadmap
 =============
-https://raw.github.com/barseghyanartur/django-dash/master/TODOS.rst
+https://github.com/barseghyanartur/django-dash/milestones
 
 Testing
 =======
